@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ahmed Zahid Çelik</title>
+  <meta name="description" content="Personal site of Ahmed Zahid Çelik. Systems engineering, OS internals, and hardware protocols.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#212121">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: -webkit-fill-available;
+      margin: 0;
+      padding: 0;
+      overflow-y: scroll;
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: #fafafa;
+      color: rgb(0 0 0 / 87%);
+      overflow-wrap: break-word;
+    }
+
+    main {
+      margin-left: auto;
+      margin-right: auto;
+      padding: 1em;
+      max-width: 832px;
+      width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+    }
+
+    h1 a, h1 a:visited, h2 a, h2 a:visited, h3 a, h3 a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1 {
+      margin-top: 0.67em;
+      margin-bottom: 0.67em;
+      font-size: 2em;
+    }
+
+    h2 {
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-size: 1.3em;
+    }
+
+    p, ul {
+      margin-top: 1em;
+      margin-bottom: 1em;
+      line-height: 1.5;
+    }
+
+    ul {
+      padding-left: 1.5em;
+    }
+
+    li {
+      margin-bottom: 0.6em;
+    }
+
+    a {
+      color: #1565c0;
+      text-decoration: none;
+    }
+
+    a:visited {
+      color: #6a1b9a;
+    }
+
+    a:hover, a:focus {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: "Roboto Mono", ui-monospace, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #121212;
+        color: rgb(255 255 255 / 87%);
+      }
+
+      a {
+        color: #90caf9;
+      }
+
+      a:visited {
+        color: #ce93d8;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main id="ahmed-celik">
+    <h1><a href="#ahmed-celik">Ahmed Zahid Çelik</a></h1>
+
+    <p>Computer Engineering student focused on systems engineering, OS internals, and hardware protocols. My work emphasizes compartmentalization, rapid recoverability, and deterministic design.</p>
+
+    <p>You can find my work on <a href="https://github.com/ahmedcelik" target="_blank" rel="noopener noreferrer">GitHub</a> and connect with me on <a href="https://linkedin.com/in/ahmedcelik" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+
+    <h2>Projects</h2>
+
+    <ul>
+      <li>
+        <strong><a href="https://github.com/ahmedcelik/austenite" target="_blank" rel="noopener noreferrer">Austenite</a></strong>: Layered native-boot VHDX workstation framework for Windows. Boots Windows from differencing A/B VHDX slots (<code>Base.vhdx</code> + <code>Child_A.vhdx</code> / <code>Child_B.vhdx</code>) via UEFI BCD <code>[locate]</code> entries, featuring zero-touch offline WinRE recovery hooks (commit, rollback, expand), deterministic partition pinning via offline <code>MountedDevices</code> GPT GUIDs, modular container orchestration, and tiered Explorer context menus for operational resilience.
+      </li>
+      <li>
+        <strong><a href="https://github.com/ahmedcelik/Lory" target="_blank" rel="noopener noreferrer">Lory</a></strong>: Cross-platform, zero-install WebHID keyboard configuration host and RGB studio (<a href="https://ahmedcelik.github.io/Lory/" target="_blank" rel="noopener noreferrer">live demo</a>) designed as a lightweight alternative to proprietary OEM software. Features a dynamic driver plugin API (<code>window.KeyForge</code>), flexible physical layouts, and an integrated virtual simulator.
+      </li>
+      <li>
+        <strong><a href="https://github.com/ahmedcelik/Lory-Drivers" target="_blank" rel="noopener noreferrer">Lory-Drivers</a></strong>: Standalone reverse-engineered hardware driver for the AULA F99 Pro communicating over a 2.4 GHz wireless dongle (<code>VID 0x3554 / PID 0xFA09</code>). Provides 14 onboard lighting modes, per-key RGB painting, telemetry readback, and real-time LED RAM streaming with RF pacing to prevent keystroke starvation.
+      </li>
+    </ul>
+
+    <h2>Languages &amp; Focus</h2>
+
+    <p>Languages: Python, C#, C, C++, Java.</p>
+    <p>Focus: Windows internals (VHDX, WinRE, BCD, Win32 P/Invoke, WMI), Linux administration, WebHID, and resilient systems architecture.</p>
+  </main>
+</body>
+</html>
